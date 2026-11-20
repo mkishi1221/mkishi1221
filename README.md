@@ -1,7 +1,7 @@
 # Masayuki Kishi
 
-Product-Engineer for early-stage startups.
+Product Engineer working with early-stage startups.
 
-I help founders build their first serious product. Product, design, and engineering held by one person, so founders get time back to work on the business instead of figuring out what to build.
+I help founders turn ideas into working products, bringing together product, design, and engineering. From figuring out what to build to actually building it, I take care of the technical side so founders can focus on growing their business.
 
-Based near London. Writing and case studies at [masayukikishi.com](https://masayukikishi.com).
+Based near London. More about my work at [masayukikishi.com](https://masayukikishi.com).
